@@ -9,7 +9,7 @@ const socialLinks = [
   },
   {
     name: "Instagram",
-    image: "/images/instagram.svg",
+    image: "/images/Instagram.svg",
     url: "https://www.instagram.com/joshuastoryvo/",
   },
   {
