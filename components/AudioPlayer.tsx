@@ -4,35 +4,50 @@
 import { useRef, useState } from "react";
 
 const tracks = [
+  // {
+  //   title: "Children's Stories",
+  //   subtitle: "Voice Sample",
+  //   src: "/audio/CHILDREN_Stories.mp3",
+  // },
+  // {
+  //   title: "Animation / Character",
+  //   subtitle: "Voice Sample",
+  //   src: "/audio/JoshuaStory_4female_Sample.mp3",
+  // },
+  // {
+  //   title: "Audiobook - Fantasy",
+  //   subtitle: "Solo",
+  //   src: "/audio/Wild%20Waters%20Studio%20-%20Audiobook%20-%20Fantasy%20%28Solo%29.mp3",
+  // },
+  // {
+  //   title: "Audiobook - Horror",
+  //   subtitle: "Multicast",
+  //   src: "/audio/Wild%20Waters%20Studio%20-%20Audiobook%20-%20Horror%20%28Multicast%29.mp3",
+  // },
+  // {
+  //   title: "Audiobook - LitRPG",
+  //   subtitle: "Duet",
+  //   src: "/audio/Wild%20Waters%20Studio%20-%20Audiobook%20-%20LitRPG%20%28Duet%29.mp3",
+  // },
+  // {
+  //   title: "Audiobook - Science Fiction",
+  //   subtitle: "Solo",
+  //   src: "/audio/Wild%20Waters%20Studio%20-%20Audiobook%20-%20Science%20Fiction%20%28Solo%29.mp3",
+  // },
   {
-    title: "Children's Stories",
+    title: "Video Game Demo",
+    subtitle: "Voice Sample",
+    src: "/audio/Joshua Story_Animation.mp3",
+  },
+  {
+    title: "Commerical Demo",
+    subtitle: "Voice Sample",
+    src: "/audio/Joshua Story - Commercial Demo.mp3",
+  },
+  {
+    title: "Animation Demo",
     subtitle: "Voice Sample",
     src: "/audio/CHILDREN_Stories.mp3",
-  },
-  {
-    title: "Animation / Character",
-    subtitle: "Voice Sample",
-    src: "/audio/JoshuaStory_4female_Sample.mp3",
-  },
-  {
-    title: "Audiobook - Fantasy",
-    subtitle: "Solo",
-    src: "/audio/Wild%20Waters%20Studio%20-%20Audiobook%20-%20Fantasy%20%28Solo%29.mp3",
-  },
-  {
-    title: "Audiobook - Horror",
-    subtitle: "Multicast",
-    src: "/audio/Wild%20Waters%20Studio%20-%20Audiobook%20-%20Horror%20%28Multicast%29.mp3",
-  },
-  {
-    title: "Audiobook - LitRPG",
-    subtitle: "Duet",
-    src: "/audio/Wild%20Waters%20Studio%20-%20Audiobook%20-%20LitRPG%20%28Duet%29.mp3",
-  },
-  {
-    title: "Audiobook - Science Fiction",
-    subtitle: "Solo",
-    src: "/audio/Wild%20Waters%20Studio%20-%20Audiobook%20-%20Science%20Fiction%20%28Solo%29.mp3",
   },
 ];
 

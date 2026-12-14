@@ -79,19 +79,19 @@ export default function ContactPage() {
 
         <div className="contact-card">
           <h2>For Appearances</h2>
-          <p>
+          {/* <p>
             For appearance bookings and talent representation:
-          </p>
-            <Image
+          </p> */}
+          <a href="mailto:JEFF@CELEBRITYTALENTBOOKING.COM">
+            JEFF@CELEBRITYTALENTBOOKING.COM
+          </a>
+            {/* <Image
               src="/images/CTB.png"
               alt="Celebrity Talent Booking"
               width={250}
               height={100}
               className="ctb-logo"
-            />
-          <a href="mailto:JEFF@CELEBRITYTALENTBOOKING.COM">
-            JEFF@CELEBRITYTALENTBOOKING.COM
-          </a>
+            /> */}
         </div>
       </section>
     </SiteLayout>

@@ -945,13 +945,13 @@ body {
   overflow-wrap: anywhere;
 }
 
-.ctb-logo {
+/* .ctb-logo {
   display: block;
-  width: 250px;
+  width: 50px;
   height: auto;
   object-fit: contain;
-  margin: 20px auto;
-}
+  margin: -20px auto;
+} */
 
 /* ============================================================
    RESPONSIVE LAYOUT
