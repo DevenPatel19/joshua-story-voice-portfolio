@@ -544,6 +544,8 @@ body {
   object-fit: contain;
 }
 
+
+
 /* ============================================================
    BOOK VAULT
 ============================================================ */
@@ -941,6 +943,14 @@ body {
   font-size: 21px;
   text-decoration: underline;
   overflow-wrap: anywhere;
+}
+
+.ctb-logo {
+  display: block;
+  width: 250px;
+  height: auto;
+  object-fit: contain;
+  margin: 20px auto;
 }
 
 /* ============================================================

@@ -3,6 +3,7 @@
 
 import { useState, type FormEvent } from "react";
 import SiteLayout from "@/components/SiteLayout";
+import Image from "next/image";
 
 export default function ContactPage() {
   const [name, setName] = useState("");
@@ -81,6 +82,13 @@ export default function ContactPage() {
           <p>
             For appearance bookings and talent representation:
           </p>
+            <Image
+              src="/images/CTB.png"
+              alt="Celebrity Talent Booking"
+              width={250}
+              height={100}
+              className="ctb-logo"
+            />
           <a href="mailto:JEFF@CELEBRITYTALENTBOOKING.COM">
             JEFF@CELEBRITYTALENTBOOKING.COM
           </a>

@@ -13,43 +13,34 @@ type YouTubeVideo = {
 
 const videoCategories: Record<string, YouTubeVideo[]> = {
   "Video Games": [
-    { id: "f6j4LQHtjc0", title: "Video Game Demo 1" },
-    { id: "hLw4WcVNu78", title: "Video Game Demo 2" },
-    { id: "zjrxWOPbhsY", title: "Video Game Demo 3" },
-    { id: "QEoKNN_o7-c", title: "Video Game Demo 4", start: 2 },
+    { id: "8oQQPlZoJPE", title: "It Reaches" },
+    { id: "zjrxWOPbhsY", title: "Above" },
+    { id: "QEoKNN_o7-c", title: "Heroes of Newerth", start: 2 },
+    { id: "xjVx7Nb6_vE", title: "Chimeras 9" },
   ],
-  Animation: [
-    { id: "xmFAkmWJ8mU", title: "Animation Demo 1" },
-    { id: "3ODCQse46ho", title: "Animation Demo 2" },
-    { id: "_IC_zGHroeA", title: "Animation Demo 3", start: 216 },
-    { id: "ePeRtqu9xwA", title: "Animation Demo 4", start: 96 },
-  ],
-  Commercial: [
-    { id: "tFZj1ylwqTE", title: "Commercial Demo 1" },
-    { id: "xsUMpxhYlwM", title: "Commercial Demo 2", start: 101 },
-    { id: "7FqVyJuVCfs", title: "Commercial Demo 3" },
-  ],
-  "In the Wild": [],
-} satisfies Record<string, YouTubeVideo[]>;
 
-const localVideos = [
-  {
-    title: "Video Sample 1",
-    src: "/video/2026-07-13-182525375.mp4",
-  },
-  {
-    title: "Video Sample 2",
-    src: "/video/20260710_094132.mp4",
-  },
-  {
-    title: "Instagram Campaign",
-    src: "/video/InstagramCampaign2_marketing.mp4",
-  },
-  {
-    title: "LitRPG Convention",
-    src: "/video/litrpgcon2026_raw.mp4",
-  },
-];
+  Animation: [
+    { id: "3ODCQse46ho", title: "Noomara" },
+    { id: "LaSSVV7cKZ8", title: "Rexxi - Frank the Robot" },
+    { id: "_IC_zGHroeA", title: "FFXII in a Nutshell", start: 216 },
+    { id: "xmFAkmWJ8mU", title: "Spiderman" },
+    // { id: "ePeRtqu9xwA", title: "Animation Demo 4", start: 96 },
+  ],
+
+  Commercial: [
+    { id: "tFZj1ylwqTE", title: "Alexander the Grape" },
+    { id: "f6j4LQHtjc0", title: "Grimps - Trailer" },
+    { id: "hLw4WcVNu78", title: "It Reaches - Trailer" },
+    { id: "7FqVyJuVCfs", title: "ADT - Wifi Master Key" },
+  ],
+
+  "In the Wild": [
+    { id: "hza5I1jBSHE", title: "LitRPG Con 26 Farewell" },
+    { id: "ChwhOSZvzb4", title: "LitRPG Con 26 Narrators" },
+    { id: "ZfSWbPQ_e6A", title: "Finding Skeletor " },
+    { id: "yt_XPMc5cgs", title: "Fluffy Pip Pippin BTS" },
+  ],
+};
 
 type Category = keyof typeof videoCategories;
 
@@ -73,6 +64,7 @@ export default function VideosPage() {
 
         <div className="content-divider" />
 
+        {/* Video category navigation */}
         <nav className="video-categories" aria-label="Video categories">
           {(Object.keys(videoCategories) as Category[]).map((category) => (
             <button
@@ -93,55 +85,45 @@ export default function VideosPage() {
 
         <div className="content-divider" />
 
-        {selectedCategory === "In the Wild" ? (
-          <div className="video-grid">
-            {localVideos.map((video) => (
-              <article className="video-card" key={video.src}>
-                <video controls preload="none">
-                  <source src={video.src} type="video/mp4" />
-                  Your browser does not support video playback.
-                </video>
-                <h2>{video.title}</h2>
-              </article>
-            ))}
-          </div>
-        ) : (
-          <div className="video-grid">
-            {videos.map((video) => (
-              <article className="video-card" key={video.id}>
-                {activeVideo === video.id ? (
-                  <div className="youtube-player">
-                    <iframe
-                      src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1${video.start ? `&start=${video.start}` : ""}`}
-                      title={video.title}
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      allowFullScreen
-                    />
-                  </div>
-                ) : (
-                  <button
-                    type="button"
-                    className="youtube-thumbnail"
-                    onClick={() => setActiveVideo(video.id)}
-                    aria-label={`Play ${video.title}`}
-                  >
-                    <Image
-                      src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`}
-                      alt={`${video.title} thumbnail`}
-                      fill
-                      sizes="(max-width: 600px) 100vw, 50vw"
-                      loading="lazy"
-                      className="youtube-thumbnail-image"
-                    />
-                    <span className="thumbnail-play-button">▶</span>
-                  </button>
-                )}
+        {/* Video gallery */}
+        <div className="video-grid">
+          {videos.map((video) => (
+            <article className="video-card" key={video.id}>
+              {activeVideo === video.id ? (
+                <div className="youtube-player">
+                  <iframe
+                    src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1${
+                      video.start ? `&start=${video.start}` : ""
+                    }`}
+                    title={video.title}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                  />
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  className="youtube-thumbnail"
+                  onClick={() => setActiveVideo(video.id)}
+                  aria-label={`Play ${video.title}`}
+                >
+                  <Image
+                    src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`}
+                    alt={`${video.title} thumbnail`}
+                    fill
+                    sizes="(max-width: 600px) 100vw, 50vw"
+                    loading="lazy"
+                    className="youtube-thumbnail-image"
+                  />
 
-                <h2>{video.title}</h2>
-              </article>
-            ))}
-          </div>
-        )}
+                  <span className="thumbnail-play-button">▶</span>
+                </button>
+              )}
+
+              <h2>{video.title}</h2>
+            </article>
+          ))}
+        </div>
       </section>
     </SiteLayout>
   );
