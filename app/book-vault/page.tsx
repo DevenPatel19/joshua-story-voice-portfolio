@@ -20,24 +20,28 @@ const audiobooks: Book[] = [
     title: "Fantasy",
     categories: ["Fantasy", "Solo", "Audiobook"],
     format: "Solo Narration",
+    audio: "/audio/Wild Waters Studio - Audiobook - Fantasy (Solo).mp3",
   },
   {
     id: 2,
     title: "Horror",
     categories: ["Horror", "Multicast", "Audiobook"],
     format: "Multicast Narration",
+    audio: "/audio/Wild Waters Studio - Audiobook - Horror (Multicast).mp3",
   },
   {
     id: 3,
     title: "LitRPG",
     categories: ["LitRPG", "Duet", "Audiobook"],
     format: "Duet Narration",
+    audio: "/audio/Wild Waters Studio - Audiobook - LitRPG (Duet).mp3",
   },
   {
     id: 4,
     title: "Science Fiction",
     categories: ["Science Fiction", "Solo", "Audiobook"],
     format: "Solo Narration",
+    audio: "/audio/Wild Waters Studio - Audiobook - Science Fiction (Solo).mp3",
   },
 ];
 
@@ -169,15 +173,30 @@ export default function BookVaultPage() {
           )}
         </div>
 
-        {/* BOOK DISPLAY AREA — TO BE BUILT LATER */}
-        <div className="book-results">
-          {filteredBooks.length === 0 && (
-            <p className="book-empty">
-              No matching entries found. Try changing your search
-              or clearing your filters.
-            </p>
-          )}
-        </div>
+        {/* BOOK DISPLAY AREA */}
+<div className="book-results">
+  {filteredBooks.length === 0 ? (
+    <p className="book-empty">
+      No matching entries found. Try changing your search
+      or clearing your filters.
+    </p>
+  ) : (
+    filteredBooks.map((book) => (
+      <article className="book-card" key={book.id}>
+        <h3>{book.title}</h3>
+
+        {book.format && <p>{book.format}</p>}
+
+        {book.audio && (
+          <audio controls preload="none">
+            <source src={book.audio} type="audio/mpeg" />
+            Your browser does not support audio playback.
+          </audio>
+        )}
+      </article>
+    ))
+  )}
+</div>
       </section>
     </SiteLayout>
   );

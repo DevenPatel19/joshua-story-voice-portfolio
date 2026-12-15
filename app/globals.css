@@ -546,6 +546,7 @@ body {
 
 
 
+
 /* ============================================================
    BOOK VAULT
 ============================================================ */
@@ -560,27 +561,35 @@ body {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  padding: 18px;
+  padding: 20px;
   background: #222222;
   color: #ffffff;
+  border: 1px solid #383838;
+  border-radius: 6px;
   box-shadow: 4px 5px 0 var(--pink-shadow);
 }
 
-.book-card h2 {
+.book-card h2,
+.book-card h3 {
   margin: 0;
+  color: var(--light-blue);
+  font-family: "Anton", sans-serif;
   font-size: 22px;
+  font-weight: 400;
+  text-transform: uppercase;
 }
 
 .book-card p {
-  margin: 3px 0 0;
+  margin: 0;
   color: #bbbbbb;
   font-size: 14px;
 }
 
 .book-card audio {
+  display: block;
   width: 100%;
+  margin-top: 5px;
 }
-
 
 /* ============================================================
    BOOK VAULT — FILTERING SYSTEM
@@ -588,7 +597,7 @@ body {
 
 .book-vault {
   background: #000000;
-  color: rgba(170, 213, 225, 1);
+  color: var(--light-blue);
   border-color: #333333;
 }
 
@@ -596,7 +605,7 @@ body {
 .book-vault h2,
 .book-vault p,
 .book-vault label {
-  color: rgba(170, 213, 225, 1);
+  color: var(--light-blue);
 }
 
 .book-vault .content-divider {
@@ -630,7 +639,7 @@ body {
 }
 
 .book-search input:focus {
-  outline: 2px solid rgba(170, 213, 225, 1);
+  outline: 2px solid var(--light-blue);
   outline-offset: 2px;
 }
 
@@ -657,7 +666,7 @@ body {
   padding: 6px 10px;
   border: none;
   background: transparent;
-  color: rgba(170, 213, 225, 1);
+  color: var(--light-blue);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 13px;
   text-decoration: underline;
@@ -679,7 +688,7 @@ body {
   border: 1px solid rgba(170, 213, 225, 0.5);
   border-radius: 4px;
   background: #111111;
-  color: rgba(170, 213, 225, 1);
+  color: var(--light-blue);
   font-family: "Anton", sans-serif;
   font-size: 15px;
   cursor: pointer;
@@ -688,7 +697,7 @@ body {
 
 .book-filter-button:hover,
 .book-filter-button.active {
-  background: rgba(170, 213, 225, 1);
+  background: var(--light-blue);
   color: #000000;
 }
 
@@ -707,20 +716,24 @@ body {
   font-size: 14px;
 }
 
-/* FUTURE BOOK DISPLAY AREA */
+/* AUDIOBOOK RESULTS */
 
 .book-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
   margin-top: 25px;
 }
 
 .book-empty {
+  grid-column: 1 / -1;
   padding: 25px 15px;
   border: 1px dashed rgba(170, 213, 225, 0.4);
   text-align: center;
   font-style: italic;
 }
 
-/* RESPONSIVE */
+/* BOOK VAULT RESPONSIVE */
 
 @media (max-width: 600px) {
   .book-filter-heading {
@@ -737,7 +750,12 @@ body {
     flex-direction: column;
     align-items: flex-start;
   }
+
+  .book-results {
+    grid-template-columns: 1fr;
+  }
 }
+
 
 
 /* ============================================================
