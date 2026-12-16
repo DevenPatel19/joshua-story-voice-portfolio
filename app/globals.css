@@ -101,7 +101,6 @@ body {
   object-fit: contain;
 }
 
-
 .social-links .imdb-icon {
   width: 100px;
   height: 52px;
@@ -308,7 +307,8 @@ body {
 }
 
 .audio-track-info {
-  flex: 1;
+  flex: 1 1 auto;
+  width: 100%;
   min-width: 0;
 }
 
@@ -331,22 +331,33 @@ body {
   font-size: 12px;
 }
 
+/* Progress bar fills the available width; time stays at the right. */
+
 .audio-progress-container {
   display: flex;
   align-items: center;
   gap: 12px;
+  width: 100%;
+  min-width: 0;
 }
 
-.audio-progress-container input {
-  flex: 1;
+.audio-progress-container input[type="range"] {
+  display: block;
+  flex: 1 1 auto;
+  width: 100%;
   min-width: 0;
-  height: 5px;
+  height: 8px;
+  margin: 0;
+  padding: 0;
   accent-color: #83aab7;
   cursor: pointer;
+  pointer-events: auto;
+  touch-action: pan-y;
 }
 
-.audio-progress-container input:disabled {
-  cursor: default;
+.audio-progress-container input[type="range"]:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
 }
 
 .audio-time {
@@ -544,9 +555,6 @@ body {
   object-fit: contain;
 }
 
-
-
-
 /* ============================================================
    BOOK VAULT
 ============================================================ */
@@ -594,6 +602,8 @@ body {
 /* ============================================================
    BOOK VAULT — FILTERING SYSTEM
 ============================================================ */
+
+/* BOOK VAULT */
 
 .book-vault {
   background: #000000;
@@ -755,8 +765,6 @@ body {
     grid-template-columns: 1fr;
   }
 }
-
-
 
 /* ============================================================
    ABOUT PAGE — BLACK AND BLUE THEME
