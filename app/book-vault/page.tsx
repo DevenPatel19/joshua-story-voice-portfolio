@@ -17,31 +17,45 @@ type Book = {
 const audiobooks: Book[] = [
   {
     id: 1,
-    title: "Fantasy",
+    title: "Fantasy Sample",
     categories: ["Fantasy", "Solo", "Audiobook"],
     format: "Solo Narration",
-    audio: "/audio/Wild Waters Studio - Audiobook - Fantasy (Solo).mp3",
+    audio: "/audio/book-vault/Wild Waters Studio - Audiobook - Fantasy (Solo).mp3",
   },
   {
     id: 2,
-    title: "Horror",
+    title: "Horror Smaple",
     categories: ["Horror", "Multicast", "Audiobook"],
     format: "Multicast Narration",
-    audio: "/audio/Wild Waters Studio - Audiobook - Horror (Multicast).mp3",
+    audio: "/audio/book-vault/Wild Waters Studio - Audiobook - Horror (Multicast).mp3",
   },
   {
     id: 3,
-    title: "LitRPG",
+    title: "LitRPG Sample",
     categories: ["LitRPG", "Duet", "Audiobook"],
     format: "Duet Narration",
-    audio: "/audio/Wild Waters Studio - Audiobook - LitRPG (Duet).mp3",
+    audio: "/audio/book-vault/Wild Waters Studio - Audiobook - LitRPG (Duet).mp3",
   },
   {
     id: 4,
-    title: "Science Fiction",
+    title: "Science Fiction Sample",
     categories: ["Science Fiction", "Solo", "Audiobook"],
     format: "Solo Narration",
-    audio: "/audio/Wild Waters Studio - Audiobook - Science Fiction (Solo).mp3",
+    audio: "/audio/book-vault/Wild Waters Studio - Audiobook - Science Fiction (Solo).mp3",
+  },
+  {
+    id: 5,
+    title: "Children Stories Sample",
+    categories: ["Science Fiction", "Solo", "Audiobook", "Fantasy"],
+    format: "Solo Narration",
+    audio: "/audio//book-vaiult/CHILDREN_Stories.mp3",
+  },
+  {
+    id: 6,
+    title: "Female Sample",
+    categories: ["Science Fiction", "Solo", "Audiobook", "Fantasy"],
+    format: "Solo Narration",
+    audio: "/audio/book-vault/JoshuaStory_4female_Sample.mp3",
   },
 ];
 

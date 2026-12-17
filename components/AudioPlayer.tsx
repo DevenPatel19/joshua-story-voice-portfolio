@@ -37,17 +37,17 @@ const tracks = [
   {
     title: "Video Game Demo",
     subtitle: "Voice Sample",
-    src: "/audio/JoshuaStory_Animation.mp3",
+    src: "/audio/demo/Joshua Story - Video Game Demo.mp3",
   },
   {
     title: "Commercial Demo",
     subtitle: "Voice Sample",
-    src: "/audio/Joshua Story - Commercial Demo.mp3",
+    src: "/audio/demo/Joshua Story - Commercial Demo.mp3",
   },
   {
     title: "Animation Demo",
     subtitle: "Voice Sample",
-    src: "/audio/CHILDREN_Stories.mp3",
+    src: "/audio/demo/JoshuaStory_Animation.mp3",
   },
 ];
 
