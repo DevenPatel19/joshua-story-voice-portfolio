@@ -43,3 +43,6 @@ next-env.d.ts
 
 # videos
 /public/video/*.mp4
+
+# Large deployment archives
+joshuastoryvo-static.zip
