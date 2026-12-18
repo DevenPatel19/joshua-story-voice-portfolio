@@ -24,7 +24,7 @@ const audiobooks: Book[] = [
   },
   {
     id: 2,
-    title: "Horror Smaple",
+    title: "Horror Sample",
     categories: ["Horror", "Multicast", "Audiobook"],
     format: "Multicast Narration",
     audio: "/audio/book-vault/Wild Waters Studio - Audiobook - Horror (Multicast).mp3",
